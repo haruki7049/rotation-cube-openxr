@@ -1,0 +1,7 @@
+## Nix
+# nix-direnv
+.direnv/
+
+# Nix result symlinks
+result*
+result-*
